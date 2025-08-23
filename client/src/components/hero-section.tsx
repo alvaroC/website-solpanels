@@ -22,7 +22,7 @@ export default function HeroSection() {
             </div>
           </div>
           
-          <div className="space-y-4 mt-40">
+          <div className="space-y-4 mt-52">
             {/* Emma - AI Expert Image */}
             <div className="relative">
               <img 
