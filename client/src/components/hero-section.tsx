@@ -6,7 +6,7 @@ export default function HeroSection() {
   return (
     <section id="hem" className="relative bg-gradient-to-br from-green-light to-white py-20 lg:py-32">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
           <div className="text-center lg:text-left">
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight">
               Sveriges <span className="text-green-primary">Framtid</span> är Solenergi
@@ -22,7 +22,7 @@ export default function HeroSection() {
             </div>
           </div>
           
-          <div className="space-y-4">
+          <div className="space-y-4 mt-12">
             {/* Emma - AI Expert Image */}
             <div className="relative">
               <img 
