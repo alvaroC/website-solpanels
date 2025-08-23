@@ -1,0 +1,61 @@
+import AIVoiceWidget from "./ai-voice-widget";
+import { Leaf, Coins } from "lucide-react";
+
+export default function HeroSection() {
+  return (
+    <section id="hem" className="relative bg-gradient-to-br from-green-light to-white py-20 lg:py-32">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div className="text-center lg:text-left">
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight">
+              Sveriges <span className="text-green-primary">Framtid</span> är Solenergi
+            </h1>
+            <p className="mt-6 text-xl text-gray-600 leading-relaxed">
+              Byt till ren, förnybar energi och spara tusentals kronor årligen. 
+              Nortvolt Solar erbjuder kompletta solpanelslösningar för hem och företag i hela Sverige.
+            </p>
+            
+            {/* AI Voice Agent Widget - Central Placement */}
+            <div className="mt-12">
+              <AIVoiceWidget />
+            </div>
+          </div>
+          
+          <div className="relative">
+            {/* Modern solar installation on Swedish house */}
+            <img 
+              src="https://images.unsplash.com/photo-1509391366360-2e959784a276?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
+              alt="Moderna solpaneler på svenskt villa tak" 
+              className="rounded-2xl shadow-2xl w-full h-auto"
+            />
+            
+            {/* Floating benefit cards */}
+            <div className="absolute -bottom-6 -left-6 bg-white rounded-xl shadow-lg p-4">
+              <div className="flex items-center space-x-3">
+                <div className="w-10 h-10 bg-green-primary rounded-full flex items-center justify-center">
+                  <Leaf className="text-white h-4 w-4" />
+                </div>
+                <div>
+                  <p className="font-semibold text-gray-900">100% Ren Energi</p>
+                  <p className="text-sm text-gray-600">Minska CO2 med 90%</p>
+                </div>
+              </div>
+            </div>
+            
+            <div className="absolute -top-6 -right-6 bg-white rounded-xl shadow-lg p-4">
+              <div className="flex items-center space-x-3">
+                <div className="w-10 h-10 bg-green-primary rounded-full flex items-center justify-center">
+                  <Coins className="text-white h-4 w-4" />
+                </div>
+                <div>
+                  <p className="font-semibold text-gray-900">Spara 25,000kr/år</p>
+                  <p className="text-sm text-gray-600">Genomsnittlig besparring</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
