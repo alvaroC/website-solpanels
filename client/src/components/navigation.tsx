@@ -11,7 +11,6 @@ export default function Navigation() {
     { href: "#tjanster", label: "Tjänster" },
     { href: "#fordelar", label: "Fördelar" },
     { href: "#installationer", label: "Installationer" },
-    { href: "#kontakt", label: "Kontakt" },
   ];
 
   const scrollToSection = (href: string) => {

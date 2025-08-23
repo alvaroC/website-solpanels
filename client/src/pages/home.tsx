@@ -4,7 +4,6 @@ import BenefitsSection from "@/components/benefits-section";
 import ServicesSection from "@/components/services-section";
 import GallerySection from "@/components/gallery-section";
 import StatsSection from "@/components/stats-section";
-import ContactSection from "@/components/contact-section";
 import Footer from "@/components/footer";
 import { Button } from "@/components/ui/button";
 import { Mic } from "lucide-react";
@@ -23,7 +22,6 @@ export default function Home() {
       <ServicesSection />
       <GallerySection />
       <StatsSection />
-      <ContactSection />
       <Footer />
       
       {/* Floating AI Agent Button for Mobile */}
