@@ -51,7 +51,7 @@ export default function HeroSection() {
 
             {/* Section divider with title */}
             <div className="text-center py-8 px-4 bg-green-light/30 rounded-xl">
-              <h3 className="text-2xl font-bold text-green-primary mb-2">Startpaket för ditt hem</h3>
+              <h3 className="text-2xl font-bold text-green-primary mb-2">Startpaket för ditt hem: Prata med Emma</h3>
               <div className="w-24 h-1 bg-green-primary mx-auto rounded-full"></div>
               <p className="text-sm text-gray-600 mt-2">Kompletta lösningar för svenska hem</p>
             </div>
