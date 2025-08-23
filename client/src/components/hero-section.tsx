@@ -6,23 +6,27 @@ export default function HeroSection() {
   return (
     <section id="hem" className="relative bg-gradient-to-br from-green-light to-white py-20 lg:py-32">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        {/* Full-width heading and text */}
+        <div className="text-center mb-16">
+          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight">
+            Sveriges <span className="text-green-primary">Framtid</span> är Solenergi
+          </h1>
+          <p className="mt-6 text-xl text-gray-600 leading-relaxed max-w-4xl mx-auto">
+            Byt till ren, förnybar energi och spara tusentals kronor årligen. 
+            Nortvolt Solar erbjuder kompletta solpanelslösningar för hem och företag i hela Sverige.
+          </p>
+        </div>
+        
+        {/* Two-column layout for widget and images */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
           <div className="text-center lg:text-left">
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight">
-              Sveriges <span className="text-green-primary">Framtid</span> är Solenergi
-            </h1>
-            <p className="mt-6 text-xl text-gray-600 leading-relaxed">
-              Byt till ren, förnybar energi och spara tusentals kronor årligen. 
-              Nortvolt Solar erbjuder kompletta solpanelslösningar för hem och företag i hela Sverige.
-            </p>
-            
             {/* AI Voice Agent Widget - Central Placement */}
-            <div className="mt-12">
+            <div>
               <AIVoiceWidget />
             </div>
           </div>
           
-          <div className="space-y-4 mt-64">
+          <div className="space-y-4">
             {/* Emma - AI Expert Image */}
             <div className="relative">
               <img 
