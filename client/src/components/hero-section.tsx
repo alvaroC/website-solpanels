@@ -1,5 +1,6 @@
 import AIVoiceWidget from "./ai-voice-widget";
-import { Leaf, Coins } from "lucide-react";
+import { Leaf, Coins, Headphones } from "lucide-react";
+import emmaImage from "@assets/generated_images/Emma_customer_service_expert_ac3baab8.png";
 
 export default function HeroSection() {
   return (
@@ -21,35 +22,59 @@ export default function HeroSection() {
             </div>
           </div>
           
-          <div className="relative">
-            {/* Modern solar installation on Swedish house */}
-            <img 
-              src="https://images.unsplash.com/photo-1509391366360-2e959784a276?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
-              alt="Moderna solpaneler på svenskt villa tak" 
-              className="rounded-2xl shadow-2xl w-full h-auto"
-            />
-            
-            {/* Floating benefit cards */}
-            <div className="absolute -bottom-6 -left-6 bg-white rounded-xl shadow-lg p-4">
-              <div className="flex items-center space-x-3">
-                <div className="w-10 h-10 bg-green-primary rounded-full flex items-center justify-center">
-                  <Leaf className="text-white h-4 w-4" />
-                </div>
-                <div>
-                  <p className="font-semibold text-gray-900">100% Ren Energi</p>
-                  <p className="text-sm text-gray-600">Minska CO2 med 90%</p>
+          <div className="space-y-8">
+            {/* Emma - AI Expert Image */}
+            <div className="relative">
+              <img 
+                src={emmaImage}
+                alt="Emma - AI Solenergi Expert med headset" 
+                className="rounded-2xl shadow-xl w-full h-auto"
+              />
+              
+              {/* Emma Info Card */}
+              <div className="absolute -bottom-4 -left-4 bg-white rounded-xl shadow-lg p-4 max-w-xs">
+                <div className="flex items-center space-x-3">
+                  <div className="w-10 h-10 bg-green-primary rounded-full flex items-center justify-center">
+                    <Headphones className="text-white h-4 w-4" />
+                  </div>
+                  <div>
+                    <p className="font-semibold text-gray-900">Prata med vår expert Emma</p>
+                    <p className="text-sm text-gray-600">Klicka på knappen "Start a Call" till vänster</p>
+                  </div>
                 </div>
               </div>
             </div>
-            
-            <div className="absolute -top-6 -right-6 bg-white rounded-xl shadow-lg p-4">
-              <div className="flex items-center space-x-3">
-                <div className="w-10 h-10 bg-green-primary rounded-full flex items-center justify-center">
-                  <Coins className="text-white h-4 w-4" />
+
+            {/* Modern solar installation on Swedish house */}
+            <div className="relative">
+              <img 
+                src="https://images.unsplash.com/photo-1509391366360-2e959784a276?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
+                alt="Moderna solpaneler på svenskt villa tak" 
+                className="rounded-2xl shadow-2xl w-full h-auto"
+              />
+              
+              {/* Floating benefit cards */}
+              <div className="absolute -bottom-6 -left-6 bg-white rounded-xl shadow-lg p-4">
+                <div className="flex items-center space-x-3">
+                  <div className="w-10 h-10 bg-green-primary rounded-full flex items-center justify-center">
+                    <Leaf className="text-white h-4 w-4" />
+                  </div>
+                  <div>
+                    <p className="font-semibold text-gray-900">100% Ren Energi</p>
+                    <p className="text-sm text-gray-600">Minska CO2 med 90%</p>
+                  </div>
                 </div>
-                <div>
-                  <p className="font-semibold text-gray-900">Spara 25,000kr/år</p>
-                  <p className="text-sm text-gray-600">Genomsnittlig besparring</p>
+              </div>
+              
+              <div className="absolute -top-6 -right-6 bg-white rounded-xl shadow-lg p-4">
+                <div className="flex items-center space-x-3">
+                  <div className="w-10 h-10 bg-green-primary rounded-full flex items-center justify-center">
+                    <Coins className="text-white h-4 w-4" />
+                  </div>
+                  <div>
+                    <p className="font-semibold text-gray-900">Spara 25,000kr/år</p>
+                    <p className="text-sm text-gray-600">Genomsnittlig besparring</p>
+                  </div>
                 </div>
               </div>
             </div>
