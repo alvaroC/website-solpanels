@@ -11,8 +11,8 @@ import { Mic } from "lucide-react";
 
 export default function Home() {
   const openMobileVoiceAgent = () => {
-    // TODO: Implement mobile AI Voice Agent
-    alert('AI Voice Agent skulle startas här - implementera widget integration');
+    // Open AI Voice Agent in new window for mobile
+    window.open('https://alvaroc.github.io/emma-ai-agent/', '_blank', 'width=400,height=600,scrollbars=yes,resizable=yes');
   };
 
   return (
