@@ -56,11 +56,11 @@ export default function HeroSection() {
               <p className="text-sm text-gray-600 mt-2">Kompletta lösningar för svenska hem</p>
             </div>
 
-            {/* Modern solar installation on Swedish house */}
+            {/* Sveriges Gröna Framtid - Main hero image */}
             <div className="relative">
               <img 
-                src="https://images.unsplash.com/photo-1509391366360-2e959784a276?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
-                alt="Moderna solpaneler på svenskt villa tak" 
+                src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
+                alt="Sveriges Gröna Framtid - Förnybar energi landskap med vindkraftverk och solpaneler" 
                 className="rounded-2xl shadow-2xl w-full h-auto"
               />
               
