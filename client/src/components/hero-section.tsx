@@ -6,16 +6,6 @@ export default function HeroSection() {
   return (
     <section id="hem" className="relative bg-gradient-to-br from-green-light to-white py-20 lg:py-32">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Full-width heading and text */}
-        <div className="text-center mb-16">
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight">
-            Sveriges <span className="text-green-primary">Framtid</span> är Solenergi
-          </h1>
-          <p className="mt-6 text-xl text-gray-600 leading-relaxed max-w-4xl mx-auto">
-            Byt till ren, förnybar energi och spara tusentals kronor årligen. 
-            Nortvolt Solar erbjuder kompletta solpanelslösningar för hem och företag i hela Sverige.
-          </p>
-        </div>
         
         {/* Hero Image - Sveriges Gröna Framtid */}
         <div className="relative rounded-3xl overflow-hidden mb-16">
