@@ -28,7 +28,7 @@ export default function Navigation() {
           <div className="flex items-center">
             <div className="flex-shrink-0">
               <h1 className="text-2xl font-bold text-green-dark flex items-center">
-                <Zap className="text-green-primary mr-2 h-6 w-6" />
+                <Zap className="text-green-primary mr-2 h-7 w-7" />
                 Nortvolt Solar
               </h1>
             </div>
@@ -41,7 +41,7 @@ export default function Navigation() {
                 <button
                   key={item.href}
                   onClick={() => scrollToSection(item.href)}
-                  className="text-gray-700 hover:text-green-primary px-3 py-2 text-sm font-medium transition-colors"
+                  className="text-gray-800 hover:text-green-primary hover:bg-green-light/50 px-4 py-2 text-base font-semibold rounded-lg transition-all duration-200 transform hover:scale-105"
                   data-testid={`nav-link-${item.label.toLowerCase()}`}
                 >
                   {item.label}
@@ -64,7 +64,7 @@ export default function Navigation() {
                     <button
                       key={item.href}
                       onClick={() => scrollToSection(item.href)}
-                      className="text-left px-4 py-2 text-lg font-medium text-gray-700 hover:text-green-primary hover:bg-green-light rounded-lg transition-colors"
+                      className="text-left px-4 py-3 text-lg font-semibold text-gray-800 hover:text-green-primary hover:bg-green-light/80 rounded-lg transition-all duration-200"
                       data-testid={`mobile-nav-link-${item.label.toLowerCase()}`}
                     >
                       {item.label}
