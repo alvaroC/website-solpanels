@@ -4,7 +4,7 @@ import emmaImage from "@assets/generated_images/Emma_customer_service_expert_ac3
 
 export default function HeroSection() {
   return (
-    <section id="hem" className="relative bg-gradient-to-br from-green-light to-white py-20 lg:py-32">
+    <section id="hem" className="relative bg-gradient-to-br from-green-light to-white pt-8 pb-20 lg:pt-12 lg:pb-32">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Hero Image - Sveriges Gröna Framtid */}
