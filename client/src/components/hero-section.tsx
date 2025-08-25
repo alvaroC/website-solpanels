@@ -26,8 +26,8 @@ export default function HeroSection() {
           />
           <div className="absolute inset-0 bg-green-dark bg-opacity-60 flex items-center justify-center">
             <div className="text-center text-white">
-              <h3 className="text-3xl md:text-4xl font-bold mb-4">Sveriges Gröna Framtid</h3>
-              <p className="text-xl max-w-2xl">Tillsammans skapar vi en hållbar framtid för kommande generationer</p>
+              <h3 className="text-3xl md:text-4xl font-bold mb-4">Sveriges Framtid är Solenergi</h3>
+              <p className="text-xl max-w-2xl">Byt till ren, förnybar energi och spara tusentals kronor årligen. Nortvolt Solar erbjuder kompletta solpanelslösningar för hem och företag i hela Sverige.</p>
             </div>
           </div>
         </div>
