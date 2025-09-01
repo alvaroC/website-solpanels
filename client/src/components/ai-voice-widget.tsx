@@ -58,7 +58,9 @@ export default function AIVoiceWidget() {
         </div>
         
         <iframe 
-          src="https://solpanel.netlify.app/" 
+          src="https://solpanel.netlify.app/"    
+          allow="microphone; camera; autoplay"
+          sandbox="allow-scripts allow-same-origin allow-forms allow-modals allow-popups"
           className="chat-agent-iframe"
           style={iframeStyle}
           title="AI Chat Assistant"
