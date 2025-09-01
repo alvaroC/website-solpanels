@@ -58,7 +58,7 @@ export default function AIVoiceWidget() {
         </div>
         
         <iframe 
-          src="https://alvaroc.github.io/emma-ai-agent/" 
+          src="https://solpanel.netlify.app/" 
           className="chat-agent-iframe"
           style={iframeStyle}
           title="AI Chat Assistant"
