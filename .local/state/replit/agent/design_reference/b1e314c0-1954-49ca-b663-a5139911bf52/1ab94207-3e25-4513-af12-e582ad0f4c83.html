@@ -1,0 +1,640 @@
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nortvolt Solar - Ledande Solenergi i Sverige</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-green': '#22c55e',
+                        'dark-green': '#166534',
+                        'light-green': '#dcfce7',
+                        'accent-green': '#16a34a'
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', 'sans-serif']
+                    }
+                }
+            }
+        };
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-slate-50 font-sans">
+    <!-- @COMPONENT: Navigation -->
+    <nav class="bg-white shadow-sm border-b border-gray-100 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <h1 class="text-2xl font-bold text-dark-green">
+                            <i class="fas fa-solar-panel text-primary-green mr-2"></i>
+                            Nortvolt Solar
+                        </h1>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#hem" class="text-gray-700 hover:text-primary-green px-3 py-2 text-sm font-medium">Hem</a>
+                        <a href="#tjanster" class="text-gray-700 hover:text-primary-green px-3 py-2 text-sm font-medium">Tjänster</a>
+                        <a href="#fordelar" class="text-gray-700 hover:text-primary-green px-3 py-2 text-sm font-medium">Fördelar</a>
+                        <a href="#installationer" class="text-gray-700 hover:text-primary-green px-3 py-2 text-sm font-medium">Installationer</a>
+                        <a href="#kontakt" class="text-gray-700 hover:text-primary-green px-3 py-2 text-sm font-medium">Kontakt</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button type="button" class="text-gray-700 hover:text-primary-green">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- @END_COMPONENT: Navigation -->
+
+    <!-- @COMPONENT: Hero Section with AI Widget -->
+    <section id="hem" class="relative bg-gradient-to-br from-light-green to-white py-20 lg:py-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="text-center lg:text-left">
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight">
+                        Sveriges <span class="text-primary-green">Framtid</span> är Solenergi
+                    </h1>
+                    <p class="mt-6 text-xl text-gray-600 leading-relaxed">
+                        Byt till ren, förnybar energi och spara tusentals kronor årligen. 
+                        Nortvolt Solar erbjuder kompletta solpanelslösningar för hem och företag i hela Sverige.
+                    </p>
+                    
+                    <!-- AI Voice Agent Widget - Central Placement -->
+                    <div class="mt-12 bg-white rounded-2xl shadow-xl p-8 border-2 border-primary-green/20">
+                        <div class="text-center mb-6">
+                            <div class="inline-flex items-center justify-center w-16 h-16 bg-primary-green rounded-full mb-4">
+                                <i class="fas fa-microphone text-white text-2xl"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-gray-900 mb-2">AI Solenergi-expert</h3>
+                            <p class="text-gray-600">Prata med vår AI-assistent för personlig rådgivning om solpaneler</p>
+                        </div>
+                        
+                        <!-- @FUNCTIONALITY: AI Voice Agent Widget Implementation -->
+                        <div class="ai-voice-widget" data-mock="true">
+                            <div class="flex items-center justify-center space-x-4 mb-6">
+                                <div class="flex space-x-1">
+                                    <div class="w-2 h-8 bg-primary-green rounded-full animate-pulse"></div>
+                                    <div class="w-2 h-12 bg-primary-green rounded-full animate-pulse delay-75"></div>
+                                    <div class="w-2 h-6 bg-primary-green rounded-full animate-pulse delay-150"></div>
+                                    <div class="w-2 h-10 bg-primary-green rounded-full animate-pulse delay-300"></div>
+                                </div>
+                            </div>
+                            
+                            <button class="w-full bg-primary-green hover:bg-accent-green text-white font-semibold py-4 px-8 rounded-xl transition-all duration-300 shadow-lg hover:shadow-xl" 
+                                    data-event="click:startVoiceAgent" data-implementation="Initialize AI voice agent conversation">
+                                <i class="fas fa-microphone mr-2"></i>
+                                Starta Röstsamtal
+                            </button>
+                            
+                            <div class="mt-4 text-sm text-gray-500 text-center">
+                                <i class="fas fa-lock mr-1"></i>
+                                Säkert och konfidentiellt
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <!-- Modern solar installation on Swedish house -->
+                    <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
+                         alt="Moderna solpaneler på svenskt villa tak" 
+                         class="rounded-2xl shadow-2xl w-full h-auto" data-mock-image="true" />
+                    
+                    <!-- Floating benefit cards -->
+                    <div class="absolute -bottom-6 -left-6 bg-white rounded-xl shadow-lg p-4">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-10 h-10 bg-primary-green rounded-full flex items-center justify-center">
+                                <i class="fas fa-leaf text-white text-sm"></i>
+                            </div>
+                            <div>
+                                <p class="font-semibold text-gray-900">100% Ren Energi</p>
+                                <p class="text-sm text-gray-600">Minska CO2 med 90%</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="absolute -top-6 -right-6 bg-white rounded-xl shadow-lg p-4">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-10 h-10 bg-primary-green rounded-full flex items-center justify-center">
+                                <i class="fas fa-coins text-white text-sm"></i>
+                            </div>
+                            <div>
+                                <p class="font-semibold text-gray-900">Spara 25,000kr/år</p>
+                                <p class="text-sm text-gray-600">Genomsnittlig besparring</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Hero Section -->
+
+    <!-- @COMPONENT: Environmental Benefits -->
+    <section id="fordelar" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Varför Välja Solenergi?</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Solenergi är inte bara bra för miljön - det är också den smartaste ekonomiska investeringen du kan göra för ditt hem eller företag.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+                <!-- Environmental Benefits -->
+                <div class="bg-light-green rounded-2xl p-8 text-center">
+                    <div class="w-16 h-16 bg-primary-green rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-earth-americas text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Miljövänlig</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        Minska ditt koldioxidavtryck med upp till 90%. En genomsnittlig villa kan spara 4 ton CO2 per år - motsvarande att plantera 100 träd.
+                    </p>
+                </div>
+                
+                <!-- Economic Benefits -->
+                <div class="bg-light-green rounded-2xl p-8 text-center">
+                    <div class="w-16 h-16 bg-primary-green rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-chart-line text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Ekonomisk Vinst</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        Återbetalningstid på 8-12 år, därefter 15+ år av gratis el. Öka fastighetsvärdet med 200,000-400,000 kr.
+                    </p>
+                </div>
+                
+                <!-- Independence -->
+                <div class="bg-light-green rounded-2xl p-8 text-center">
+                    <div class="w-16 h-16 bg-primary-green rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-home text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Energioberoende</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        Bli oberoende av stigande elpriser. Producera din egen rena energi och sälja överskott tillbaka till nätet.
+                    </p>
+                </div>
+            </div>
+            
+            <!-- Large environmental impact image -->
+            <div class="relative rounded-3xl overflow-hidden">
+                <!-- Green energy concept with wind turbines and solar panels -->
+                <img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1200&h=400" 
+                     alt="Förnybar energi landskap med vindkraftverk och solpaneler" 
+                     class="w-full h-64 md:h-80 object-cover" data-mock-image="true" />
+                <div class="absolute inset-0 bg-dark-green bg-opacity-60 flex items-center justify-center">
+                    <div class="text-center text-white">
+                        <h3 class="text-3xl md:text-4xl font-bold mb-4">Sveriges Gröna Framtid</h3>
+                        <p class="text-xl max-w-2xl">Tillsammans skapar vi en hållbar framtid för kommande generationer</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Environmental Benefits -->
+
+    <!-- @COMPONENT: Services Section -->
+    <section id="tjanster" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Våra Tjänster</h2>
+                <p class="text-xl text-gray-600">Kompletta solenergilösningar från konsultation till installation och service</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <div class="space-y-8">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-primary-green rounded-lg flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-home text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-900 mb-2">Solpaneler för Villa</h3>
+                                <p class="text-gray-700">Skräddarsydda lösningar för enfamiljshus. Från 50,000 kr inklusive installation och 25 års garanti.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-primary-green rounded-lg flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-building text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-900 mb-2">Företagsinstallationer</h3>
+                                <p class="text-gray-700">Storskaliga solpanelsystem för företag. ROI på 6-8 år och betydande kostnadsbesparingar.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-primary-green rounded-lg flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-battery-full text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-900 mb-2">Energilagring</h3>
+                                <p class="text-gray-700">Batterilösningar för att lagra överskottsenergi. Maximera självförsörjning och energisäkerhet.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-primary-green rounded-lg flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-tools text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-900 mb-2">Service & Underhåll</h3>
+                                <p class="text-gray-700">Kontinuerlig övervakning och underhåll för optimal prestanda genom hela systemets livslängd.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <!-- Business solar installation -->
+                    <img src="https://images.unsplash.com/photo-1497440001374-f26997328c1b?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
+                         alt="Kommersiell solpanelsinstallation på företagsbyggnad" 
+                         class="rounded-2xl shadow-xl w-full h-auto" data-mock-image="true" />
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Services Section -->
+
+    <!-- @COMPONENT: Installation Gallery -->
+    <section id="installationer" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Våra Installationer</h2>
+                <p class="text-xl text-gray-600">Se exempel på våra professionella solpanelsinstallationer över hela Sverige</p>
+            </div>
+            
+            <!-- @MAP: installations.map(installation => ( -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="relative group overflow-hidden rounded-2xl shadow-lg">
+                    <!-- Residential solar installation -->
+                    <img src="https://images.unsplash.com/photo-1559302504-64aae6ca6b6d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=600&h=400" 
+                         alt="Solpaneler på rött villa tak i svensk förort" 
+                         class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300" data-mock-image="true" />
+                    <div class="absolute inset-0 bg-dark-green bg-opacity-0 group-hover:bg-opacity-60 transition-all duration-300 flex items-center justify-center">
+                        <div class="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <h3 class="text-xl font-bold mb-2">Villa i Göteborg</h3>
+                            <p>32 paneler, 12.8 kW system</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative group overflow-hidden rounded-2xl shadow-lg">
+                    <!-- Modern house with solar panels -->
+                    <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=600&h=400" 
+                         alt="Modern svensk villa med integrerade solpaneler" 
+                         class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300" data-mock-image="true" />
+                    <div class="absolute inset-0 bg-dark-green bg-opacity-0 group-hover:bg-opacity-60 transition-all duration-300 flex items-center justify-center">
+                        <div class="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <h3 class="text-xl font-bold mb-2">Villa i Stockholm</h3>
+                            <p>28 paneler, 11.2 kW system</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative group overflow-hidden rounded-2xl shadow-lg">
+                    <!-- Large commercial installation -->
+                    <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=600&h=400" 
+                         alt="Stor kommersiell solpanelsinstallation på industribyggnad" 
+                         class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300" data-mock-image="true" />
+                    <div class="absolute inset-0 bg-dark-green bg-opacity-0 group-hover:bg-opacity-60 transition-all duration-300 flex items-center justify-center">
+                        <div class="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <h3 class="text-xl font-bold mb-2">Företag i Malmö</h3>
+                            <p>200 paneler, 80 kW system</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative group overflow-hidden rounded-2xl shadow-lg">
+                    <!-- Rural installation -->
+                    <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=600&h=400" 
+                         alt="Solpaneler på gul trävilla i svensk landsbygd" 
+                         class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300" data-mock-image="true" />
+                    <div class="absolute inset-0 bg-dark-green bg-opacity-0 group-hover:bg-opacity-60 transition-all duration-300 flex items-center justify-center">
+                        <div class="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <h3 class="text-xl font-bold mb-2">Gård i Västergötland</h3>
+                            <p>48 paneler, 19.2 kW system</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative group overflow-hidden rounded-2xl shadow-lg">
+                    <!-- Apartment building installation -->
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=600&h=400" 
+                         alt="Solpaneler på flerfamiljshus i svensk stad" 
+                         class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300" data-mock-image="true" />
+                    <div class="absolute inset-0 bg-dark-green bg-opacity-0 group-hover:bg-opacity-60 transition-all duration-300 flex items-center justify-center">
+                        <div class="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <h3 class="text-xl font-bold mb-2">Bostadsrättsförening</h3>
+                            <p>120 paneler, 48 kW system</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative group overflow-hidden rounded-2xl shadow-lg">
+                    <!-- Ground mounted installation -->
+                    <img src="https://pixabay.com/get/g659ce910c20e91da9c1250428df54dbd578ad6b12490e7ef6f3b21338c3d089bf6b3504c8774c7ea367198e10808890895357105777a112c96eab0793d86c883_1280.jpg" 
+                         alt="Markinstallation av solpaneler på öppen mark" 
+                         class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300" data-mock-image="true" />
+                    <div class="absolute inset-0 bg-dark-green bg-opacity-0 group-hover:bg-opacity-60 transition-all duration-300 flex items-center justify-center">
+                        <div class="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <h3 class="text-xl font-bold mb-2">Solpark i Skåne</h3>
+                            <p>500 paneler, 200 kW system</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- @END_MAP -->
+            
+            <div class="text-center mt-12">
+                <button class="bg-primary-green hover:bg-accent-green text-white font-semibold py-4 px-8 rounded-xl transition-all duration-300 shadow-lg hover:shadow-xl" 
+                        data-event="click:showMoreProjects">
+                    <i class="fas fa-images mr-2"></i>
+                    Se Fler Projekt
+                </button>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Installation Gallery -->
+
+    <!-- @COMPONENT: Statistics Section -->
+    <section class="py-20 bg-primary-green">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-white mb-4">Nortvolt Solar i Siffror</h2>
+                <p class="text-xl text-green-100">Våra resultat talar för sig själva</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="text-5xl font-bold text-white mb-2" data-bind="stats.installations">2,500+</div>
+                    <p class="text-green-100 text-lg">Installationer</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-5xl font-bold text-white mb-2" data-bind="stats.co2Saved">15,000</div>
+                    <p class="text-green-100 text-lg">Ton CO₂ Sparat</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-5xl font-bold text-white mb-2" data-bind="stats.mwGenerated">45</div>
+                    <p class="text-green-100 text-lg">MW Installerad Effekt</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-5xl font-bold text-white mb-2" data-bind="stats.yearsExperience">15</div>
+                    <p class="text-green-100 text-lg">År av Erfarenhet</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Statistics Section -->
+
+    <!-- @COMPONENT: Contact Section -->
+    <section id="kontakt" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Kontakta Oss</h2>
+                <p class="text-xl text-gray-600">Vi täcker hela Sverige med våra solenergilösningar</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <div>
+                    <div class="bg-white rounded-2xl shadow-xl p-8">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-6">Få en Gratis Konsultation</h3>
+                        <form class="space-y-6" data-implementation="Contact form handling">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Namn</label>
+                                <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-green focus:border-transparent" 
+                                       placeholder="Ditt fullständiga namn" data-mock="true">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">E-post</label>
+                                <input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-green focus:border-transparent" 
+                                       placeholder="din@email.se" data-mock="true">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Telefon</label>
+                                <input type="tel" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-green focus:border-transparent" 
+                                       placeholder="070-123 45 67" data-mock="true">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Typ av fastighet</label>
+                                <select class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-green focus:border-transparent" data-mock="true">
+                                    <option>Villa</option>
+                                    <option>Företag</option>
+                                    <option>Flerfamiljshus</option>
+                                    <option>Annat</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Meddelande</label>
+                                <textarea rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-green focus:border-transparent" 
+                                          placeholder="Berätta om ditt projekt..." data-mock="true"></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-primary-green hover:bg-accent-green text-white font-semibold py-4 px-8 rounded-xl transition-all duration-300 shadow-lg hover:shadow-xl"
+                                    data-event="click:submitContactForm">
+                                <i class="fas fa-paper-plane mr-2"></i>
+                                Skicka Förfrågan
+                            </button>
+                        </form>
+                    </div>
+                </div>
+                
+                <div class="space-y-8">
+                    <div class="bg-white rounded-2xl shadow-xl p-8">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-6">Kontaktinformation</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-primary-green rounded-lg flex items-center justify-center">
+                                    <i class="fas fa-phone text-white"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-gray-900">Telefon</p>
+                                    <p class="text-gray-600">08-123 456 78</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-primary-green rounded-lg flex items-center justify-center">
+                                    <i class="fas fa-envelope text-white"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-gray-900">E-post</p>
+                                    <p class="text-gray-600">info@nortvolt-solar.se</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-primary-green rounded-lg flex items-center justify-center">
+                                    <i class="fas fa-map-marker-alt text-white"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-gray-900">Huvudkontor</p>
+                                    <p class="text-gray-600">Solenergivägen 1, 115 21 Stockholm</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white rounded-2xl shadow-xl p-8">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-6">Täckningsområde</h3>
+                        <p class="text-gray-700 mb-4">Vi installerar solpaneler i hela Sverige med lokala team i:</p>
+                        <div class="grid grid-cols-2 gap-2 text-sm text-gray-600">
+                            <div class="flex items-center">
+                                <i class="fas fa-check-circle text-primary-green mr-2"></i>
+                                Stockholm
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-check-circle text-primary-green mr-2"></i>
+                                Göteborg
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-check-circle text-primary-green mr-2"></i>
+                                Malmö
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-check-circle text-primary-green mr-2"></i>
+                                Uppsala
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-check-circle text-primary-green mr-2"></i>
+                                Västerås
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-check-circle text-primary-green mr-2"></i>
+                                Örebro
+                            </div>
+                        </div>
+                        <p class="text-sm text-gray-500 mt-4">
+                            <i class="fas fa-info-circle mr-1"></i>
+                            Kontakta oss för att bekräfta tillgänglighet i ditt område
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Contact Section -->
+
+    <!-- @COMPONENT: Footer -->
+    <footer class="bg-dark-green text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">
+                        <i class="fas fa-solar-panel text-primary-green mr-2"></i>
+                        Nortvolt Solar
+                    </h3>
+                    <p class="text-green-100 leading-relaxed">
+                        Sveriges ledande solenergiföretag. Vi skapar en hållbar framtid med ren, förnybar energi för hem och företag.
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Tjänster</h4>
+                    <ul class="space-y-2 text-green-100">
+                        <li><a href="#" class="hover:text-primary-green transition-colors">Solpaneler för Villa</a></li>
+                        <li><a href="#" class="hover:text-primary-green transition-colors">Företagsinstallationer</a></li>
+                        <li><a href="#" class="hover:text-primary-green transition-colors">Energilagring</a></li>
+                        <li><a href="#" class="hover:text-primary-green transition-colors">Service & Underhåll</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Information</h4>
+                    <ul class="space-y-2 text-green-100">
+                        <li><a href="#" class="hover:text-primary-green transition-colors">Om Oss</a></li>
+                        <li><a href="#" class="hover:text-primary-green transition-colors">Våra Projekt</a></li>
+                        <li><a href="#" class="hover:text-primary-green transition-colors">Garanti</a></li>
+                        <li><a href="#" class="hover:text-primary-green transition-colors">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Följ Oss</h4>
+                    <div class="flex space-x-4 mb-4">
+                        <a href="#" class="w-10 h-10 bg-primary-green rounded-full flex items-center justify-center hover:bg-accent-green transition-colors">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-primary-green rounded-full flex items-center justify-center hover:bg-accent-green transition-colors">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-primary-green rounded-full flex items-center justify-center hover:bg-accent-green transition-colors">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                    <p class="text-green-100 text-sm">
+                        Håll dig uppdaterad med de senaste nyheterna inom solenergi
+                    </p>
+                </div>
+            </div>
+            
+            <div class="border-t border-green-700 mt-12 pt-8 text-center">
+                <p class="text-green-100">
+                    © 2024 Nortvolt Solar. Alla rättigheter förbehållna. | 
+                    <a href="#" class="hover:text-primary-green transition-colors">Integritetspolicy</a> | 
+                    <a href="#" class="hover:text-primary-green transition-colors">Villkor</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+    <!-- @END_COMPONENT: Footer -->
+
+    <!-- Floating AI Agent Button for Mobile -->
+    <div class="fixed bottom-6 right-6 z-50 md:hidden">
+        <button class="w-16 h-16 bg-primary-green hover:bg-accent-green text-white rounded-full shadow-2xl flex items-center justify-center transition-all duration-300 animate-pulse" 
+                data-event="click:openMobileVoiceAgent">
+            <i class="fas fa-microphone text-xl"></i>
+        </button>
+    </div>
+
+    <script>
+        // TODO: Implement AI Voice Agent integration
+        // TODO: Implement form submission handling
+        // TODO: Implement smooth scrolling navigation
+        // TODO: Implement mobile menu toggle
+        // TODO: Implement image lazy loading for performance
+        
+        (function() {
+            // Simple mobile menu toggle
+            const mobileMenuButton = document.querySelector('.md\\:hidden button');
+            if (mobileMenuButton) {
+                mobileMenuButton.addEventListener('click', function() {
+                    // TODO: Implement mobile menu dropdown
+                    console.log('Mobile menu clicked - implement dropdown');
+                });
+            }
+            
+            // Smooth scrolling for navigation links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+            
+            // AI Voice Agent interaction placeholders
+            document.querySelectorAll('[data-event*="VoiceAgent"]').forEach(button => {
+                button.addEventListener('click', function() {
+                    // TODO: Initialize AI Voice Agent widget
+                    console.log('AI Voice Agent activation - implement widget integration');
+                    alert('AI Voice Agent skulle startas här - implementera widget integration');
+                });
+            });
+        })();
+    </script>
+</body>
+</html>
